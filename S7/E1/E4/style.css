@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.ui {
+    height: 100vh;
+}
+
+
+.menu {
+    height: 5vh;
+    display: flex;
+    flex-flow: row;
+    justify-content: center;
+    align-items: center;
+    background-color: tomato;
+}
+
+.menu-item {
+    min-width: 200px;
+    height: 100%;
+    border: 1px gold dashed;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.burger-menu {
+    display: none;
+}
+
+
+.content {
+    padding: 16px;
+}
+
+
+@media screen and (max-width: 500px) {
+
+    
+    .menu {
+        display: none;
+    }
+
+    
+    .burger-menu {
+        display: flex;
+        position: fixed;
+        top: 10px;
+        left: 10px;
+        height: 3em;
+        width: 3em;
+        border-radius: 50%;
+        background-color: lightgray;
+        color: white;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    }
+}

@@ -1,0 +1,172 @@
+:root {
+    --base-background-color: white;
+    --secondary-background-color: whitesmoke;
+    --base-text-color: black;
+    --secondary-text-color: gray;
+    --badge-color: lime;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 30% auto;
+    grid-template-rows: 10% auto 10%;
+    grid-template-areas:
+        "search-bar chat-heading"
+        "contacts chat"
+        "contacts chat-input";
+    height: 100vh;
+}
+
+
+
+div.chat-heading {
+    grid-area: chat-heading;
+    background-color: var(--secondary-background-color);
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+}
+
+div.search-bar {
+    grid-area: search-bar;
+    background-color: var(--secondary-background-color);
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+}
+
+div.chat {
+    grid-area: chat;
+    height: 100%;
+    width: 100%;
+    padding: 16px 32px;
+}
+
+div.contacts {
+    grid-area: contacts;
+    height: 100%;
+    width: 100%;
+    overflow-y: auto;
+}
+
+div.chat-input {
+    grid-area: chat-input;
+    background-color: var(--secondary-background-color);
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+
+
+
+.contact {
+    height: 10vh;
+    display: flex;
+    flex-flow: row;
+    align-items: center;
+    padding-left: 10px;
+}
+
+.contact:nth-child(even) {
+    background-color: var(--secondary-background-color);
+}
+
+div.search-bar input {
+    height: 2em;
+    width: 100%;
+    border: 0;
+    border-radius: 0.9em;
+    padding: 0 10px;
+}
+
+.avatar {
+    height: 5vh;
+    width: 5vh;
+    border-radius: 50%;
+    background-color: var(--badge-color);
+    color: var(--base-background-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.chat-heading .avatar {
+    margin-right: 8px;
+}
+
+.interlocutor {
+    font-weight: bold;
+}
+
+.contact-container {
+    padding-left: 10px;
+}
+
+.contact-container .status {
+    font-size: 0.8em;
+    color: var(--secondary-text-color);
+}
+
+
+
+.chat .message {
+    width: 75%;
+    min-height: 10vh;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    box-sizing: border-box;
+    margin: 10px;
+}
+
+.chat .message .time {
+    color: var(--secondary-text-color);
+    margin-left: 4px;
+}
+
+.chat .message .time::before {
+    content: '@';
+}
+
+
+.chat .message:nth-child(odd) {
+    background-color: var(--secondary-background-color);
+    float: left;
+    clear: right;
+}
+
+
+.chat .message:nth-child(even) {
+    background-color: var(--badge-color);
+    float: right;
+    clear: left;
+    text-align: right;
+}
+
+
+
+.chat-input input[type="text"] {
+    width: 300px;
+    padding: 4px 8px;
+}
+
+.chat-input input[type="button"] {
+    padding: 4px 12px;
+}

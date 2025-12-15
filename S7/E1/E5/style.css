@@ -1,0 +1,142 @@
+:root {
+  --base-background-color: white;
+  --secondary-background-color: #f5f5f5;
+  --base-text-color: black;
+  --secondary-text-color: gray;
+  --badge-color: lime;
+  --border-color: #e0e0e0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+
+.container {
+  display: grid;
+  grid-template-columns: 30% auto;
+  grid-template-rows: 60px auto 60px;
+  grid-template-areas:
+    "sidebar chat-heading"
+    "sidebar chat"
+    "sidebar chat-input";
+  height: 100vh;
+}
+
+
+.sidebar {
+  grid-area: sidebar;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--secondary-background-color);
+  border-right: 1px solid var(--border-color);
+}
+
+.search-bar {
+  padding: 8px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.search-bar input {
+  width: 100%;
+  height: 2em;
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+  padding: 0 10px;
+}
+
+
+.contacts {
+  overflow-y: auto;
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 14px;
+}
+
+.contact:hover {
+  background-color: #eeeeee;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #ccc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 8px;
+  font-weight: bold;
+}
+
+.contact-container .name {
+  font-weight: bold;
+}
+
+.contact-container .status {
+  font-size: 12px;
+  color: var(--secondary-text-color);
+}
+
+
+.chat-heading {
+  grid-area: chat-heading;
+  background-color: var(--secondary-background-color);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+
+.chat {
+  grid-area: chat;
+  padding: 32px 80px;
+  overflow-y: auto;
+}
+
+.message {
+  text-align: center;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.message .content {
+  margin-bottom: 2px;
+}
+
+.message .time {
+  font-size: 12px;
+  color: var(--secondary-text-color);
+}
+
+
+.chat-input {
+  grid-area: chat-input;
+  background-color: var(--secondary-background-color);
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.chat-input input[type="text"] {
+  width: 300px;
+  padding: 4px 8px;
+}
+
+.chat-input input[type="button"] {
+  padding: 4px 10px;
+}

@@ -1,0 +1,15 @@
+input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+}
+
+
+input[type="checkbox"]:hover {
+    box-shadow: 0 0 4px #8ab6ff;
+}
+
+
+input[type="checkbox"]:checked {
+    outline: 2px solid #ff0000;
+}

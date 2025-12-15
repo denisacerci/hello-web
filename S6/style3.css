@@ -1,0 +1,55 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    background-color: #f2f2f2;
+}
+
+.box {
+    width: 380px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.box h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    color: #444;
+}
+
+input[type="text"], select, textarea {
+    width: 100%;
+    padding: 9px;
+    border-radius: 4px;
+    border: 1px solid #c6c6c6;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    background-color: #fafafa;
+}
+
+textarea {
+    height: 130px;
+}
+
+/* buton puțin diferit */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #3fae5c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #349a50;
+}

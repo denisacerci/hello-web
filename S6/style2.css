@@ -1,0 +1,23 @@
+table, td, th {
+    border: 1px solid #bbb;
+    border-collapse: collapse;
+    padding: 10px;
+    font-family: Verdana, sans-serif;
+    font-size: 14px;
+}
+
+
+tr:nth-child(odd) {
+    background-color: #e5ccff;
+}
+
+
+tr:first-child {
+    background-color: #99c7ff;
+    color: black;
+}
+
+
+tr:last-child {
+    background-color: #b1e2a8;
+}

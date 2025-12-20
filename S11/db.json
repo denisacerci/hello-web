@@ -1,0 +1,8 @@
+{
+  "users": [
+    { "id": 1, "name": "Andrei", "type": "admin" },
+    { "id": 2, "name": "Maria", "type": "regular" },
+    { "id": 3, "name": "Ioana", "type": "admin" },
+    { "id": 4, "name": "Paul", "type": "regular" }
+  ]
+}
